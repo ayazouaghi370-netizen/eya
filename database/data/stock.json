@@ -1,0 +1,146 @@
+{
+  "p-1": {
+    "quantity": 21,
+    "lowStockThreshold": 5
+  },
+  "p-2": {
+    "quantity": 30,
+    "lowStockThreshold": 5
+  },
+  "p-3": {
+    "quantity": 15,
+    "lowStockThreshold": 3
+  },
+  "p-4": {
+    "quantity": 18,
+    "lowStockThreshold": 4
+  },
+  "p-5": {
+    "quantity": 22,
+    "lowStockThreshold": 5
+  },
+  "p-6": {
+    "quantity": 14,
+    "lowStockThreshold": 3
+  },
+  "p-7": {
+    "quantity": 40,
+    "lowStockThreshold": 8
+  },
+  "p-8": {
+    "quantity": 16,
+    "lowStockThreshold": 3
+  },
+  "p-fashion-1": {
+    "quantity": 20,
+    "lowStockThreshold": 4
+  },
+  "p-fashion-2": {
+    "quantity": 35,
+    "lowStockThreshold": 5
+  },
+  "p-beauty-1": {
+    "quantity": 25,
+    "lowStockThreshold": 5
+  },
+  "p-beauty-2": {
+    "quantity": 40,
+    "lowStockThreshold": 8
+  },
+  "p-elec-1": {
+    "quantity": 15,
+    "lowStockThreshold": 3
+  },
+  "p-elec-2": {
+    "quantity": 22,
+    "lowStockThreshold": 4
+  },
+  "p-sport-1": {
+    "quantity": 18,
+    "lowStockThreshold": 3
+  },
+  "p-sport-2": {
+    "quantity": 30,
+    "lowStockThreshold": 5
+  },
+  "p-1795900843352-211": {
+    "quantity": 13,
+    "lowStockThreshold": 3
+  },
+  "p-1795900878394-548": {
+    "quantity": 13,
+    "lowStockThreshold": 3
+  },
+  "p-1795901031924-841": {
+    "quantity": 13,
+    "lowStockThreshold": 3
+  },
+  "p-1795901572677-210": {
+    "quantity": 15,
+    "lowStockThreshold": 3
+  },
+  "p-1795901590596-812": {
+    "quantity": 15,
+    "lowStockThreshold": 3
+  },
+  "undefined": {
+    "quantity": 7,
+    "lowStockThreshold": 3
+  },
+  "p-1795902174130-944": {
+    "quantity": 15,
+    "lowStockThreshold": 3
+  },
+  "p-1795902445393-0": {
+    "quantity": 15,
+    "lowStockThreshold": 3
+  },
+  "p-1795903317421-929": {
+    "quantity": 15,
+    "lowStockThreshold": 3
+  },
+  "p-1795903683617-219": {
+    "quantity": 15,
+    "lowStockThreshold": 3
+  },
+  "p-1795903935549-354": {
+    "quantity": 15,
+    "lowStockThreshold": 3
+  },
+  "p-1795959467378-300": {
+    "quantity": 15,
+    "lowStockThreshold": 3
+  },
+  "p-1795959804197-228": {
+    "quantity": 15,
+    "lowStockThreshold": 3
+  },
+  "p-1795961887826-926": {
+    "quantity": 15,
+    "lowStockThreshold": 3
+  },
+  "p-1795964273494-949": {
+    "quantity": 15,
+    "lowStockThreshold": 3
+  },
+  "p-1795964467592-265": {
+    "quantity": 15,
+    "lowStockThreshold": 3
+  },
+  "p-1795964546146-687": {
+    "quantity": 15,
+    "lowStockThreshold": 3
+  },
+  "p-1795964762166-432": {
+    "quantity": 15,
+    "lowStockThreshold": 3
+  },
+  "p-1795987548845-301": {
+    "quantity": 15,
+    "lowStockThreshold": 3
+  },
+  "p-1795987588681-650": {
+    "quantity": 15,
+    "lowStockThreshold": 3
+  }
+}

@@ -1,0 +1,551 @@
+[
+  {
+    "id": "notif-1795990306930",
+    "userId": "anonymous",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-152719 d'un montant de 56.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-29T22:11:46.930Z"
+  },
+  {
+    "id": "notif-1795989193051",
+    "userId": "anonymous",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-258654 d'un montant de 56.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-29T21:53:13.051Z"
+  },
+  {
+    "id": "notif-1795987939954",
+    "userId": "anonymous",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-923075 d'un montant de 56.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-29T21:32:19.954Z"
+  },
+  {
+    "id": "notif-1795987896314",
+    "userId": "anonymous",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-194668 d'un montant de 56.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-29T21:31:36.314Z"
+  },
+  {
+    "id": "notif-1795987588836",
+    "userId": "usr-1795987588530-568",
+    "type": "order_status",
+    "title": "Commande #LH-TN-315660 mise à jour",
+    "message": "Le statut de votre commande est maintenant : cancelled",
+    "isRead": false,
+    "createdAt": "2026-11-29T21:26:28.836Z"
+  },
+  {
+    "id": "notif-1795987588824",
+    "userId": "usr-1795987588530-568",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-315660 d'un montant de 129.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-29T21:26:28.824Z"
+  },
+  {
+    "id": "notif-1795987588685",
+    "userId": "usr-1795987588530-568",
+    "type": "welcome",
+    "title": "Marhba bik sur LocalHub Tunisie !",
+    "message": "Bienvenue Habib Artisan Test. Découvrez les créations de nos artisans locaux.",
+    "isRead": false,
+    "createdAt": "2026-11-29T21:26:28.685Z"
+  },
+  {
+    "id": "notif-1795965289347",
+    "userId": "anonymous",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-609010 d'un montant de 56.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-29T15:14:49.347Z"
+  },
+  {
+    "id": "notif-1795964762296",
+    "userId": "usr-1795964762043-951",
+    "type": "order_status",
+    "title": "Commande #LH-TN-304038 mise à jour",
+    "message": "Le statut de votre commande est maintenant : cancelled",
+    "isRead": false,
+    "createdAt": "2026-11-29T15:06:02.296Z"
+  },
+  {
+    "id": "notif-1795964762285",
+    "userId": "usr-1795964762043-951",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-304038 d'un montant de 129.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-29T15:06:02.285Z"
+  },
+  {
+    "id": "notif-1795964762162",
+    "userId": "usr-1795964762043-951",
+    "type": "welcome",
+    "title": "Marhba bik sur LocalHub Tunisie !",
+    "message": "Bienvenue Habib Artisan Test. Découvrez les créations de nos artisans locaux.",
+    "isRead": false,
+    "createdAt": "2026-11-29T15:06:02.162Z"
+  },
+  {
+    "id": "notif-1795964546587",
+    "userId": "usr-1795964545648-656",
+    "type": "order_status",
+    "title": "Commande #LH-TN-164942 mise à jour",
+    "message": "Le statut de votre commande est maintenant : cancelled",
+    "isRead": false,
+    "createdAt": "2026-11-29T15:02:26.587Z"
+  },
+  {
+    "id": "notif-1795964546565",
+    "userId": "usr-1795964545648-656",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-164942 d'un montant de 129.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-29T15:02:26.565Z"
+  },
+  {
+    "id": "notif-1795964546153",
+    "userId": "usr-1795964545648-656",
+    "type": "welcome",
+    "title": "Marhba bik sur LocalHub Tunisie !",
+    "message": "Bienvenue Habib Artisan Test. Découvrez les créations de nos artisans locaux.",
+    "isRead": false,
+    "createdAt": "2026-11-29T15:02:26.153Z"
+  },
+  {
+    "id": "notif-1795964467739",
+    "userId": "usr-1795964467442-627",
+    "type": "order_status",
+    "title": "Commande #LH-TN-267204 mise à jour",
+    "message": "Le statut de votre commande est maintenant : cancelled",
+    "isRead": false,
+    "createdAt": "2026-11-29T15:01:07.739Z"
+  },
+  {
+    "id": "notif-1795964467728",
+    "userId": "usr-1795964467442-627",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-267204 d'un montant de 129.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-29T15:01:07.728Z"
+  },
+  {
+    "id": "notif-1795964467589",
+    "userId": "usr-1795964467442-627",
+    "type": "welcome",
+    "title": "Marhba bik sur LocalHub Tunisie !",
+    "message": "Bienvenue Habib Artisan Test. Découvrez les créations de nos artisans locaux.",
+    "isRead": false,
+    "createdAt": "2026-11-29T15:01:07.589Z"
+  },
+  {
+    "id": "notif-1795964273643",
+    "userId": "usr-1795964273333-318",
+    "type": "order_status",
+    "title": "Commande #LH-TN-793990 mise à jour",
+    "message": "Le statut de votre commande est maintenant : cancelled",
+    "isRead": false,
+    "createdAt": "2026-11-29T14:57:53.643Z"
+  },
+  {
+    "id": "notif-1795964273631",
+    "userId": "usr-1795964273333-318",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-793990 d'un montant de 129.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-29T14:57:53.631Z"
+  },
+  {
+    "id": "notif-1795964273485",
+    "userId": "usr-1795964273333-318",
+    "type": "welcome",
+    "title": "Marhba bik sur LocalHub Tunisie !",
+    "message": "Bienvenue Habib Artisan Test. Découvrez les créations de nos artisans locaux.",
+    "isRead": false,
+    "createdAt": "2026-11-29T14:57:53.485Z"
+  },
+  {
+    "id": "notif-1795961888286",
+    "userId": "usr-1795961887515-276",
+    "type": "order_status",
+    "title": "Commande #LH-TN-775161 mise à jour",
+    "message": "Le statut de votre commande est maintenant : cancelled",
+    "isRead": false,
+    "createdAt": "2026-11-29T14:18:08.286Z"
+  },
+  {
+    "id": "notif-1795961888267",
+    "userId": "usr-1795961887515-276",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-775161 d'un montant de 129.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-29T14:18:08.267Z"
+  },
+  {
+    "id": "notif-1795961887826",
+    "userId": "usr-1795961887515-276",
+    "type": "welcome",
+    "title": "Marhba bik sur LocalHub Tunisie !",
+    "message": "Bienvenue Habib Artisan Test. Découvrez les créations de nos artisans locaux.",
+    "isRead": false,
+    "createdAt": "2026-11-29T14:18:07.826Z"
+  },
+  {
+    "id": "notif-1795959804379",
+    "userId": "usr-1795959804028-359",
+    "type": "order_status",
+    "title": "Commande #LH-TN-191728 mise à jour",
+    "message": "Le statut de votre commande est maintenant : cancelled",
+    "isRead": false,
+    "createdAt": "2026-11-29T13:43:24.379Z"
+  },
+  {
+    "id": "notif-1795959804364",
+    "userId": "usr-1795959804028-359",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-191728 d'un montant de 129.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-29T13:43:24.364Z"
+  },
+  {
+    "id": "notif-1795959804196",
+    "userId": "usr-1795959804028-359",
+    "type": "welcome",
+    "title": "Marhba bik sur LocalHub Tunisie !",
+    "message": "Bienvenue Habib Artisan Test. Découvrez les créations de nos artisans locaux.",
+    "isRead": false,
+    "createdAt": "2026-11-29T13:43:24.196Z"
+  },
+  {
+    "id": "notif-1795959467469",
+    "userId": "usr-1795959467269-730",
+    "type": "order_status",
+    "title": "Commande #LH-TN-345629 mise à jour",
+    "message": "Le statut de votre commande est maintenant : cancelled",
+    "isRead": false,
+    "createdAt": "2026-11-29T13:37:47.469Z"
+  },
+  {
+    "id": "notif-1795959467458",
+    "userId": "usr-1795959467269-730",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-345629 d'un montant de 129.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-29T13:37:47.458Z"
+  },
+  {
+    "id": "notif-1795959467364",
+    "userId": "usr-1795959467269-730",
+    "type": "welcome",
+    "title": "Marhba bik sur LocalHub Tunisie !",
+    "message": "Bienvenue Habib Artisan Test. Découvrez les créations de nos artisans locaux.",
+    "isRead": false,
+    "createdAt": "2026-11-29T13:37:47.364Z"
+  },
+  {
+    "id": "notif-1795904888031",
+    "userId": "ayazouaghi370@gmail.com",
+    "type": "welcome",
+    "title": "Inscription à la Gazette Artisanale",
+    "message": "Bienvenue ! Votre email ayazouaghi370@gmail.com a été enregistré pour la Gazette de l'artisanat tunisien.",
+    "isRead": false,
+    "createdAt": "2026-11-28T22:28:08.031Z"
+  },
+  {
+    "id": "notif-1795903935585",
+    "userId": "usr-1795903935458-638",
+    "type": "order_status",
+    "title": "Commande #LH-TN-358500 mise à jour",
+    "message": "Le statut de votre commande est maintenant : cancelled",
+    "isRead": false,
+    "createdAt": "2026-11-28T22:12:15.585Z"
+  },
+  {
+    "id": "notif-1795903935577",
+    "userId": "usr-1795903935458-638",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-358500 d'un montant de 129.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-28T22:12:15.577Z"
+  },
+  {
+    "id": "notif-1795903935464",
+    "userId": "usr-1795903935458-638",
+    "type": "welcome",
+    "title": "Marhba bik sur LocalHub Tunisie !",
+    "message": "Bienvenue Habib Artisan Test. Découvrez les créations de nos artisans locaux.",
+    "isRead": false,
+    "createdAt": "2026-11-28T22:12:15.464Z"
+  },
+  {
+    "id": "notif-1795903683658",
+    "userId": "usr-1795903683522-147",
+    "type": "order_status",
+    "title": "Commande #LH-TN-718256 mise à jour",
+    "message": "Le statut de votre commande est maintenant : cancelled",
+    "isRead": false,
+    "createdAt": "2026-11-28T22:08:03.658Z"
+  },
+  {
+    "id": "notif-1795903683649",
+    "userId": "usr-1795903683522-147",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-718256 d'un montant de 129.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-28T22:08:03.649Z"
+  },
+  {
+    "id": "notif-1795903683610",
+    "userId": "usr-1795903683522-147",
+    "type": "welcome",
+    "title": "Marhba bik sur LocalHub Tunisie !",
+    "message": "Bienvenue Habib Artisan Test. Découvrez les créations de nos artisans locaux.",
+    "isRead": false,
+    "createdAt": "2026-11-28T22:08:03.610Z"
+  },
+  {
+    "id": "notif-1795903317479",
+    "userId": "usr-1795903317282-768",
+    "type": "order_status",
+    "title": "Commande #LH-TN-574498 mise à jour",
+    "message": "Le statut de votre commande est maintenant : cancelled",
+    "isRead": false,
+    "createdAt": "2026-11-28T22:01:57.479Z"
+  },
+  {
+    "id": "notif-1795903317448",
+    "userId": "usr-1795903317282-768",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-574498 d'un montant de 129.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-28T22:01:57.448Z"
+  },
+  {
+    "id": "notif-1795903317288",
+    "userId": "usr-1795903317282-768",
+    "type": "welcome",
+    "title": "Marhba bik sur LocalHub Tunisie !",
+    "message": "Bienvenue Habib Artisan Test. Découvrez les créations de nos artisans locaux.",
+    "isRead": false,
+    "createdAt": "2026-11-28T22:01:57.288Z"
+  },
+  {
+    "id": "notif-1795902691557",
+    "userId": "ayazouaghi370@gmail.com",
+    "type": "welcome",
+    "title": "Inscription à la Gazette Artisanale",
+    "message": "Bienvenue ! Votre email ayazouaghi370@gmail.com a été enregistré pour la Gazette de l'artisanat tunisien.",
+    "isRead": false,
+    "createdAt": "2026-11-28T21:51:31.557Z"
+  },
+  {
+    "id": "notif-1795902445433",
+    "userId": "usr-1795902445232-466",
+    "type": "order_status",
+    "title": "Commande #LH-TN-237615 mise à jour",
+    "message": "Le statut de votre commande est maintenant : cancelled",
+    "isRead": false,
+    "createdAt": "2026-11-28T21:47:25.433Z"
+  },
+  {
+    "id": "notif-1795902445419",
+    "userId": "usr-1795902445232-466",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-237615 d'un montant de 129.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-28T21:47:25.419Z"
+  },
+  {
+    "id": "notif-1795902445249",
+    "userId": "usr-1795902445232-466",
+    "type": "welcome",
+    "title": "Marhba bik sur LocalHub Tunisie !",
+    "message": "Bienvenue Habib Artisan Test. Découvrez les créations de nos artisans locaux.",
+    "isRead": false,
+    "createdAt": "2026-11-28T21:47:25.249Z"
+  },
+  {
+    "id": "notif-1795902174173",
+    "userId": "usr-1795902173992-357",
+    "type": "order_status",
+    "title": "Commande #LH-TN-280356 mise à jour",
+    "message": "Le statut de votre commande est maintenant : cancelled",
+    "isRead": false,
+    "createdAt": "2026-11-28T21:42:54.173Z"
+  },
+  {
+    "id": "notif-1795902174159",
+    "userId": "usr-1795902173992-357",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-280356 d'un montant de 129.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-28T21:42:54.159Z"
+  },
+  {
+    "id": "notif-1795902173999",
+    "userId": "usr-1795902173992-357",
+    "type": "welcome",
+    "title": "Marhba bik sur LocalHub Tunisie !",
+    "message": "Bienvenue Habib Artisan Test. Découvrez les créations de nos artisans locaux.",
+    "isRead": false,
+    "createdAt": "2026-11-28T21:42:54.000Z"
+  },
+  {
+    "id": "notif-1795901767600",
+    "userId": "anonymous",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-903681 d'un montant de 56.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-28T21:36:07.600Z"
+  },
+  {
+    "id": "notif-1795901590629",
+    "userId": "usr-1795901590484-659",
+    "type": "order_status",
+    "title": "Commande #LH-TN-226899 mise à jour",
+    "message": "Le statut de votre commande est maintenant : cancelled",
+    "isRead": false,
+    "createdAt": "2026-11-28T21:33:10.629Z"
+  },
+  {
+    "id": "notif-1795901590617",
+    "userId": "usr-1795901590484-659",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-226899 d'un montant de 129.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-28T21:33:10.617Z"
+  },
+  {
+    "id": "notif-1795901590491",
+    "userId": "usr-1795901590484-659",
+    "type": "welcome",
+    "title": "Marhba bik sur LocalHub Tunisie !",
+    "message": "Bienvenue Habib Artisan Test. Découvrez les créations de nos artisans locaux.",
+    "isRead": false,
+    "createdAt": "2026-11-28T21:33:10.491Z"
+  },
+  {
+    "id": "notif-1795901572720",
+    "userId": "usr-1795901572569-850",
+    "type": "order_status",
+    "title": "Commande #LH-TN-772220 mise à jour",
+    "message": "Le statut de votre commande est maintenant : cancelled",
+    "isRead": false,
+    "createdAt": "2026-11-28T21:32:52.720Z"
+  },
+  {
+    "id": "notif-1795901572710",
+    "userId": "usr-1795901572569-850",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-772220 d'un montant de 129.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-28T21:32:52.710Z"
+  },
+  {
+    "id": "notif-1795901572575",
+    "userId": "usr-1795901572569-850",
+    "type": "welcome",
+    "title": "Marhba bik sur LocalHub Tunisie !",
+    "message": "Bienvenue Habib Artisan Test. Découvrez les créations de nos artisans locaux.",
+    "isRead": false,
+    "createdAt": "2026-11-28T21:32:52.575Z"
+  },
+  {
+    "id": "notif-1795901032073",
+    "userId": "usr-1795901031766-697",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-312192 d'un montant de 129.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-28T21:23:52.073Z"
+  },
+  {
+    "id": "notif-1795901031923",
+    "userId": "usr-1795901031766-697",
+    "type": "welcome",
+    "title": "Marhba bik sur LocalHub Tunisie !",
+    "message": "Bienvenue Habib Artisan Test. Découvrez les créations de nos artisans locaux.",
+    "isRead": false,
+    "createdAt": "2026-11-28T21:23:51.923Z"
+  },
+  {
+    "id": "notif-1795900878538",
+    "userId": "usr-1795900878228-284",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-494861 d'un montant de 129.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-28T21:21:18.538Z"
+  },
+  {
+    "id": "notif-1795900878389",
+    "userId": "usr-1795900878228-284",
+    "type": "welcome",
+    "title": "Marhba bik sur LocalHub Tunisie !",
+    "message": "Bienvenue Habib Artisan Test. Découvrez les créations de nos artisans locaux.",
+    "isRead": false,
+    "createdAt": "2026-11-28T21:21:18.389Z"
+  },
+  {
+    "id": "notif-1795900843490",
+    "userId": "usr-1795900843168-393",
+    "type": "order_placed",
+    "title": "Commande confirmée !",
+    "message": "Votre commande #LH-TN-678997 d'un montant de 129.00 DT a été transmise aux ateliers.",
+    "isRead": false,
+    "createdAt": "2026-11-28T21:20:43.490Z"
+  },
+  {
+    "id": "notif-1795900843340",
+    "userId": "usr-1795900843168-393",
+    "type": "welcome",
+    "title": "Marhba bik sur LocalHub Tunisie !",
+    "message": "Bienvenue Habib Artisan Test. Découvrez les créations de nos artisans locaux.",
+    "isRead": false,
+    "createdAt": "2026-11-28T21:20:43.340Z"
+  },
+  {
+    "id": "notif-1",
+    "userId": "33333333-3333-3333-3333-333333333333",
+    "type": "welcome",
+    "title": "Marhba bik sur LocalHub Tunisie !",
+    "message": "Votre compte a été activé. Profitez de 15% de réduction avec le code TOUNES15.",
+    "isRead": true,
+    "createdAt": "2026-11-20T10:00:00Z"
+  },
+  {
+    "id": "notif-2",
+    "userId": "33333333-3333-3333-3333-333333333333",
+    "type": "order_status",
+    "title": "Commande #LH-TN-849201 Livrée",
+    "message": "Votre commande a été livrée avec succès par notre transporteur express.",
+    "isRead": false,
+    "createdAt": "2026-11-21T16:00:00Z"
+  }
+]

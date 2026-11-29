@@ -1,0 +1,26 @@
+{
+  "name": "localhub",
+  "version": "1.0.0",
+  "description": "LocalHub Tunisie - Multi-Vendor E-Commerce Distributed Platform",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm run build --prefix frontend",
+    "test": "node test-services.js",
+    "test:e2e": "node test-e2e.js",
+    "dev:all": "node start-all.js",
+    "install:all": "npm install --prefix api-gateway && npm install --prefix auth-service && npm install --prefix store-service && npm install --prefix product-service && npm install --prefix order-service && npm install --prefix stock-service && npm install --prefix notification-service && npm install --prefix frontend",
+    "dev:gateway": "node api-gateway/server.js",
+    "dev:auth": "node auth-service/server.js",
+    "dev:store": "node store-service/server.js",
+    "dev:product": "node product-service/server.js",
+    "dev:order": "node order-service/server.js",
+    "dev:stock": "node stock-service/server.js",
+    "dev:notification": "node notification-service/server.js",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "start:backend": "node api-gateway/server.js",
+    "db:seed:mongo": "node database/seed-mongo.js",
+    "docker:up": "docker-compose up --build",
+    "docker:down": "docker-compose down"
+  }
+}

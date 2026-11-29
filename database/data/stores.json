@@ -1,0 +1,90 @@
+[
+  {
+    "id": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+    "sellerId": "22222222-2222-2222-2222-222222222221",
+    "name": "Atelier Fekhar Nabeul",
+    "slug": "atelier-fekhar-nabeul",
+    "category": "Céramique & Poterie Artisanale",
+    "location": "Nabeul - Cité des Potiers",
+    "bio": "Poterie tournée à la main et céramiques émaillées aux nuances lavande et bleu de Nabeul.",
+    "badge": "Artisan Certifié",
+    "rating": 4.96,
+    "reviewsCount": 342,
+    "responseTime": "< 1 h",
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
+    "banner": "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=800&q=80",
+    "followers": "3.4k",
+    "featuredItems": [
+      "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=300&q=80",
+      "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=300&q=80",
+      "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=300&q=80"
+    ],
+    "createdAt": "2021-03-15T10:00:00Z"
+  },
+  {
+    "id": "bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb",
+    "sellerId": "22222222-2222-2222-2222-222222222222",
+    "name": "Dar El Margoum & Fouta",
+    "slug": "dar-el-margoum-fouta",
+    "category": "Tissage Traditionnel & Laine",
+    "location": "Djerba - Houmt Souk",
+    "bio": "Klim, margoum authentique et plaids en pure laine tissés sur métiers à tisser traditionnels.",
+    "badge": "Patrimoine Vivant",
+    "rating": 4.93,
+    "reviewsCount": 220,
+    "responseTime": "< 2 h",
+    "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80",
+    "banner": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80",
+    "followers": "4.8k",
+    "featuredItems": [
+      "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=300&q=80",
+      "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=300&q=80",
+      "https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=300&q=80"
+    ],
+    "createdAt": "2020-07-20T14:30:00Z"
+  },
+  {
+    "id": "cccccccc-cccc-cccc-cccc-cccccccccccc",
+    "sellerId": "22222222-2222-2222-2222-222222222223",
+    "name": "Fadaa El Fodha & Bijoux",
+    "slug": "fadaa-el-fodha-bijoux",
+    "category": "Bijouterie & Argent Berbère",
+    "location": "Médina de Tunis - Souk El Fekka",
+    "bio": "Bijoux ancestraux en argent massif 925, khomsa ciselée main et améthystes naturelles.",
+    "badge": "Maître Orfèvre",
+    "rating": 4.98,
+    "reviewsCount": 489,
+    "responseTime": "< 30 min",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+    "banner": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=80",
+    "followers": "7.1k",
+    "featuredItems": [
+      "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=300&q=80",
+      "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=300&q=80",
+      "https://images.unsplash.com/photo-1611591475152-4735d387bd21?auto=format&fit=crop&w=300&q=80"
+    ],
+    "createdAt": "2019-11-10T09:15:00Z"
+  },
+  {
+    "id": "dddddddd-dddd-dddd-dddd-dddddddddddd",
+    "sellerId": "22222222-2222-2222-2222-222222222224",
+    "name": "Distillerie Zhar & Aromates",
+    "slug": "distillerie-zhar-aromates",
+    "category": "Distillation & Huiles Naturelles",
+    "location": "Zaghouan & Sidi Bou Saïd",
+    "bio": "Fleurs d'oranger (Zhar), eau de rose de Zaghouan, lavande et jasmin distillés à l'alambic en cuivre.",
+    "badge": "100% Naturel & Bio",
+    "rating": 4.89,
+    "reviewsCount": 185,
+    "responseTime": "< 2 h",
+    "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80",
+    "banner": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80",
+    "followers": "2.5k",
+    "featuredItems": [
+      "https://images.unsplash.com/photo-1608248597359-0d12e68f3a38?auto=format&fit=crop&w=300&q=80",
+      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=300&q=80",
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=300&q=80"
+    ],
+    "createdAt": "2022-04-05T11:45:00Z"
+  }
+]

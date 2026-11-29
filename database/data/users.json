@@ -1,0 +1,234 @@
+[
+  {
+    "id": "admin-security-aya",
+    "email": "ayazouaghi370@gmail.com",
+    "passwordHash": "$2b$10$Z2qh.4Tbe/rWev5VjqosIu1JGfgBQK4dp.vXlMHIH4GuBG/y.q27S",
+    "fullName": "Aya Zouaghi (Security Admin)",
+    "role": "admin",
+    "phone": "+216 98 000 000",
+    "avatarUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-29T22:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-1111-1111-111111111111",
+    "email": "admin@localhub.tn",
+    "passwordHash": "$2a$10$zblwZy9tZaMEHpVmN2DY9.2Al8lLl.GJSZJ255DK0.peCZDBCMhiC",
+    "fullName": "Admin LocalHub Tunisie",
+    "role": "admin",
+    "phone": "+216 71 000 000",
+    "avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-28T21:20:42.435Z"
+  },
+  {
+    "id": "22222222-2222-2222-2222-222222222221",
+    "email": "fekhar@nabeul.tn",
+    "passwordHash": "$2a$10$zblwZy9tZaMEHpVmN2DY9.2Al8lLl.GJSZJ255DK0.peCZDBCMhiC",
+    "fullName": "Maître Ali Fekhari",
+    "role": "seller",
+    "storeId": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+    "phone": "+216 72 200 100",
+    "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-28T21:20:42.436Z"
+  },
+  {
+    "id": "22222222-2222-2222-2222-222222222222",
+    "email": "margoum@djerba.tn",
+    "passwordHash": "$2a$10$zblwZy9tZaMEHpVmN2DY9.2Al8lLl.GJSZJ255DK0.peCZDBCMhiC",
+    "fullName": "Salma Ben Amor",
+    "role": "seller",
+    "storeId": "bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb",
+    "phone": "+216 75 600 200",
+    "avatarUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-28T21:20:42.436Z"
+  },
+  {
+    "id": "33333333-3333-3333-3333-333333333333",
+    "email": "client@tounes.tn",
+    "passwordHash": "$2a$10$zblwZy9tZaMEHpVmN2DY9.2Al8lLl.GJSZJ255DK0.peCZDBCMhiC",
+    "fullName": "Yassine Mansour",
+    "role": "customer",
+    "phone": "+216 98 123 456",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-28T21:20:42.436Z"
+  },
+  {
+    "id": "usr-1795900843168-393",
+    "email": "artisan.test.1795900843065@tounes.tn",
+    "passwordHash": "$2a$10$DRJE5d1gwKDaQdwCllr3ie0z8bdFBDceEjwvp6FS.KPO27tlK9LCm",
+    "fullName": "Habib Artisan Test",
+    "role": "seller",
+    "phone": "+216 98 765 432",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-28T21:20:43.168Z"
+  },
+  {
+    "id": "usr-1795900878228-284",
+    "email": "artisan.test.1795900878126@tounes.tn",
+    "passwordHash": "$2a$10$NemhlnW/PLkT7tNR/bAVneOjh98p/HOfDexjC3sxKnZThEWJBLW4i",
+    "fullName": "Habib Artisan Test",
+    "role": "seller",
+    "phone": "+216 98 765 432",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-28T21:21:18.228Z"
+  },
+  {
+    "id": "usr-1795901031766-697",
+    "email": "artisan.test.1795901031637@tounes.tn",
+    "passwordHash": "$2a$10$tDtxPT4RST1Xv6aEngMR9ekRUXUV3SlE6s8KReecPKJFO9.gv.wD.",
+    "fullName": "Habib Artisan Test",
+    "role": "seller",
+    "phone": "+216 98 765 432",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-28T21:23:51.766Z"
+  },
+  {
+    "id": "usr-1795901572569-850",
+    "email": "artisan.test.1795901572482@tounes.tn",
+    "passwordHash": "$2a$10$TAkP16xHfS2hLaP2GHB3LOZSQb/4A/nf.HpSj4d3/JIQheRFxLELm",
+    "fullName": "Habib Artisan Test",
+    "role": "seller",
+    "phone": "+216 98 765 432",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-28T21:32:52.569Z"
+  },
+  {
+    "id": "usr-1795901590484-659",
+    "email": "artisan.test.1795901590401@tounes.tn",
+    "passwordHash": "$2a$10$tGRjU43aVgFKp4zxN.eqvO9tjAeA2kC9xHSJfM16O2rxEoHRD1wyW",
+    "fullName": "Habib Artisan Test",
+    "role": "seller",
+    "phone": "+216 98 765 432",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-28T21:33:10.485Z"
+  },
+  {
+    "id": "usr-1795902173992-357",
+    "email": "artisan.test.1795902173884@tounes.tn",
+    "passwordHash": "$2a$10$05CxXh79t.ojDv4jKEWvrelQ7Go7144ilNs64enEHF7ItY2r7611C",
+    "fullName": "Habib Artisan Test",
+    "role": "seller",
+    "phone": "+216 98 765 432",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-28T21:42:53.992Z"
+  },
+  {
+    "id": "usr-1795902445232-466",
+    "email": "artisan.test.1795902445135@tounes.tn",
+    "passwordHash": "$2a$10$K7bZGw8u8S/Y31Lhimab6uqI4oYQl4Peus5umED2aDvHWJ4EZSH5u",
+    "fullName": "Habib Artisan Test",
+    "role": "seller",
+    "phone": "+216 98 765 432",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-28T21:47:25.232Z"
+  },
+  {
+    "id": "usr-1795903317282-768",
+    "email": "artisan.test.1795903317183@tounes.tn",
+    "passwordHash": "$2a$10$lx1FFLbHz/7YD.oZWa9qc.YQlLbzImIY.SqKQG5jfAO9j.bBPRZ8S",
+    "fullName": "Habib Artisan Test",
+    "role": "seller",
+    "phone": "+216 98 765 432",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-28T22:01:57.282Z"
+  },
+  {
+    "id": "usr-1795903683522-147",
+    "email": "artisan.test.1795903683442@tounes.tn",
+    "passwordHash": "$2a$10$kn5LcZgWz2ULS4hCC3dvhO8efDcNtU3ilxY0sJGo52yx/iRyz67Qe",
+    "fullName": "Habib Artisan Test",
+    "role": "seller",
+    "phone": "+216 98 765 432",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-28T22:08:03.522Z"
+  },
+  {
+    "id": "usr-1795903935458-638",
+    "email": "artisan.test.1795903935379@tounes.tn",
+    "passwordHash": "$2a$10$rGmHCWOyORkizscFarDTtODbJw6qLcvPNEkA8XNURh14/0kLM5u9m",
+    "fullName": "Habib Artisan Test",
+    "role": "seller",
+    "phone": "+216 98 765 432",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-28T22:12:15.458Z"
+  },
+  {
+    "id": "usr-1795959467269-730",
+    "email": "artisan.test.1795959467169@tounes.tn",
+    "passwordHash": "$2a$10$zl84y.cmkCo6gaLO9wK2Y.mMwAqw4kxajqgrOn0xBKgCVKijaaYcS",
+    "fullName": "Habib Artisan Test",
+    "role": "seller",
+    "phone": "+216 98 765 432",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-29T13:37:47.269Z"
+  },
+  {
+    "id": "usr-1795959804028-359",
+    "email": "artisan.test.1795959803909@tounes.tn",
+    "passwordHash": "$2a$10$mXivTsd7SMmukpd35bnWlu8NMAQJ5tCV69h0RyidRABCPd1LZ5srG",
+    "fullName": "Habib Artisan Test",
+    "role": "seller",
+    "phone": "+216 98 765 432",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-29T13:43:24.028Z"
+  },
+  {
+    "id": "usr-1795961887515-276",
+    "email": "artisan.test.1795961887299@tounes.tn",
+    "passwordHash": "$2a$10$.V8IqoFmLMSnRuvOi0rjQOaECKb6Utyd0zs5Hikw.YAL1VSurVS6S",
+    "fullName": "Habib Artisan Test",
+    "role": "seller",
+    "phone": "+216 98 765 432",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-29T14:18:07.515Z"
+  },
+  {
+    "id": "usr-1795964273333-318",
+    "email": "artisan.test.1795964273222@tounes.tn",
+    "passwordHash": "$2a$10$5sYV22HenIjSItBdqFeVV.qR/RgW6.GvNPpXnMlfT0NtBHPQgXJjy",
+    "fullName": "Habib Artisan Test",
+    "role": "seller",
+    "phone": "+216 98 765 432",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-29T14:57:53.333Z"
+  },
+  {
+    "id": "usr-1795964467442-627",
+    "email": "artisan.test.1795964467333@tounes.tn",
+    "passwordHash": "$2a$10$ZbEHpP.VnJf.//h1oMQO1OvdtCMf/bILpkS5JISAlbrBm1B9CW3ii",
+    "fullName": "Habib Artisan Test",
+    "role": "seller",
+    "phone": "+216 98 765 432",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-29T15:01:07.442Z"
+  },
+  {
+    "id": "usr-1795964545648-656",
+    "email": "artisan.test.1795964545435@tounes.tn",
+    "passwordHash": "$2a$10$wrMaCi91tQnCWaf/o2zxFu63Ol7sRJ8BwuIj0dv23gk8qJW/ngGV2",
+    "fullName": "Habib Artisan Test",
+    "role": "seller",
+    "phone": "+216 98 765 432",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-29T15:02:25.648Z"
+  },
+  {
+    "id": "usr-1795964762043-951",
+    "email": "artisan.test.1795964761953@tounes.tn",
+    "passwordHash": "$2a$10$FjLUL9WucwSYZKXx9MLG5eGFhhU.xgA3W9WCD/HdHBsHD9qFHhyZy",
+    "fullName": "Habib Artisan Test",
+    "role": "seller",
+    "phone": "+216 98 765 432",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-29T15:06:02.043Z"
+  },
+  {
+    "id": "usr-1795987588530-568",
+    "email": "artisan.test.1795987588421@tounes.tn",
+    "passwordHash": "$2a$10$aZnsIhX5vuNBzUeDeXfegenYiHgD9JC8jaPNX1hwsUUHcCn1NYzpy",
+    "fullName": "Habib Artisan Test",
+    "role": "seller",
+    "phone": "+216 98 765 432",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-11-29T21:26:28.530Z"
+  }
+]
