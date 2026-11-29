@@ -5,6 +5,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "postinstall": "npm install --prefix frontend",
     "build": "npm run build --prefix frontend",
     "test": "node test-services.js",
     "test:e2e": "node test-e2e.js",
