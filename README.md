@@ -1,24 +1,25 @@
-# 🛍️ LocalHub — Plateforme E-Commerce Multi-Vendeurs Répartie
+# 🛍️ LocalHub Tunisie — Plateforme E-Commerce Multi-Vendeurs Répartie
 
-> **Projet Universitaire — Systèmes Répartis / Applications Réparties**  
-> **Titre Académique :** *"Conception et développement d'une plateforme E-commerce multi-vendeurs basée sur une architecture distribuée."*  
-> Développé avec **React + Vite**, **Node.js (Express)**, **Supabase PostgreSQL**, et **Docker Compose**.
+> **Projet Universitaire — Systèmes Répartis / Applications Distribuées**  
+> **Thème :** *"Conception et implémentation d'une plateforme E-Commerce multi-vendeurs haute-disponibilité basée sur une architecture microservices répartie."*  
+> **Auteur :** Aya Zouaghi  
+> **Dépôt GitHub :** [https://github.com/ayazouaghi370-netizen/eya](https://github.com/ayazouaghi370-netizen/eya)
 
 ---
 
 ## 🏛️ 1. Architecture Répartie & Rôle des Microservices
 
-Le système applique une **architecture orientée microservices**. Chaque service métier est autonome, possède ses propres responsabilités, s'exécute sur un port distinct et communique via des **APIs REST HTTP** à travers une **Passerelle API (API Gateway)** :
+Le système implémente le patron d'architecture **Microservices Répartis** avec un point d'accès unique (**API Gateway Pattern**). Chaque service métier est totalement découplé, autonome, s'exécute sur son propre port d'écoute et expose une API REST standardisée :
 
 ```
                         ┌─────────────────────────────────────────┐
                         │          Frontend React + Vite          │
-                        │       (Port 5173 · Thème Lavande/DT)    │
+                        │       (Port 5173 · Tailwind Mauve/DT)   │
                         └────────────────────┬────────────────────┘
-                                             │ HTTP REST
+                                             │ HTTP REST / JSON
                         ┌────────────────────▼────────────────────┐
                         │               API GATEWAY               │
-                        │           (Port 8080 / Express)         │
+                        │         (Port 8080 · Express Proxy)     │
                         └──────┬──────┬──────┬──────┬──────┬──────┘
                                │      │      │      │      │      │
             ┌──────────────────┘      │      │      │      │      └─────────────────┐
@@ -28,181 +29,157 @@ Le système applique une **architecture orientée microservices**. Chaque servic
             │                         │      │      │      │                        │
             └─────────────────────────┴──────┴──────┴──────┴────────────────────────┘
                                              │
-                                             ▼
-                             Base PostgreSQL (Supabase)
-                           + Persistance Répartie Locale
+                        ┌────────────────────▼────────────────────┐
+                        │         PERSISTANCE HYBRIDE & RÉSILIENCE│
+                        │  - MongoDB (NoSQL Collections)          │
+                        │  - Modèle Relationnel SQL (schema.sql)  │
+                        │  - Moteur Local JSON Résilient ACID     │
+                        └─────────────────────────────────────────┘
 ```
 
 ---
 
-## 📋 2. Rôles et Responsabilités de chaque Service
+## 🛠️ 2. Technologies & Stack Technique Utilisée
 
-| Service | Port | Rôle et Responsabilités (Explication pour le Jury) |
+### 🖥️ Frontend (Interface Utilisateur & Expérience Client)
+* **React 18** : Bibliothèque déclarative par composants réactifs.
+* **Vite** : Bundler et environnement de développement moderne ultra-rapide.
+* **Tailwind CSS** : Stylisation utility-first, thème moderne Lavande / Mauve (`#7c3aed`), responsive complet.
+* **Lucide React** : Pack d'icônes vectorielles légères et modernes.
+* **Canvas-Confetti** : Célébrations graphiques interactives lors du passage de commande.
+
+### ⚙️ Backend & Systèmes Répartis
+* **Node.js (v18+)** : Environnement d'exécution JavaScript asynchrone et événementiel.
+* **Express.js** : Framework backend léger pour la création d'APIs REST.
+* **http-proxy-middleware** : Routage transparent et reverse-proxy au niveau de l'API Gateway.
+* **cors & express-rate-limit** : Sécurisation des accès cross-origin et protection contre les requêtes abusives.
+
+### 🔐 Sécurité & Authentification (RBAC)
+* **JSON Web Tokens (JWT)** : Signature cryptographique sécurisée des sessions utilisateurs.
+* **Bcrypt.js** : Hachage salé unidirectionnel des mots de passe.
+* **Contrôle d'accès basé sur les rôles (RBAC)** :
+  * 👑 **Security Admin** : Supervision complète, modération, gestion des utilisateurs et métriques.
+  * 🏪 **Vendeur / Artisan** : Gestion des ateliers, stocks, commandes et produits.
+  * 👤 **Client** : Navigation, panier multi-boutiques, suivi des commandes et notifications.
+
+### 💾 Persistance des Données (Stockage Hybride & Tolérance aux Pannes)
+* **MongoDB (NoSQL)** : Collections distribuées (`users`, `stores`, `products`, `orders`, `stock`, `notifications`).
+* **PostgreSQL / SQL** : Schéma relationnel complet modélisé avec contraintes ACID (`database/schema.sql`).
+* **Stockage Résilient Intégré (JSON Engine)** : Moteur de persistance local transactionnel qui garantit un fonctionnement continu sans coupure en cas d'indisponibilité du serveur MongoDB externe.
+
+### 🚢 DevOps, Conteneurisation & Déploiement
+* **Docker & Docker Compose** : Déploiement multi-conteneurs orchestré de l'ensemble des 7 microservices + MongoDB.
+* **Git & GitHub** : Gestion de versions et collaboration ([ayazouaghi370-netizen/eya](https://github.com/ayazouaghi370-netizen/eya)).
+* **Vercel** : Déploiement continu (CI/CD) du frontend SPA avec réécritures d'URL (`vercel.json`).
+
+---
+
+## 📋 3. Détail des Microservices et Ports Réseau
+
+| Service | Port | Description & Responsabilités |
 | :--- | :---: | :--- |
-| **API Gateway** | `8080` | **Point d'entrée unique (Single Point of Contact)**. Il route les requêtes frontend vers les microservices sous-jacents, dissimule la topologie interne du réseau et implémente un mécanisme de tolérance aux pannes (Circuit Breaker / Dégradation gracieuse). |
-| **Auth Service** | `3001` | **Gestion des Identités et Autorisations (RBAC)** : Inscription, connexion, génération de jetons **JWT** sécurisés, hachage des mots de passe avec **bcryptjs**, et contrôle des rôles (`customer`, `seller`, `admin`). |
-| **Store Service** | `3002` | **Gestion des Boutiques et Ateliers** : Profils des vendeurs, logos, bannières, spécialités régionales (Nabeul, Djerba, Tunis, Zaghouan), coordonnées et évaluations des ateliers. |
-| **Product Service** | `3003` | **Catalogue & Produits** : Recherche full-text, filtrage multicritères par catégorie et artisan, opérations CRUD pour les vendeurs. Appelle le Stock Service via REST lors de l'ajout d'une création. |
-| **Order Service** | `3004` | **Commandes Multi-Vendeurs** : Gestion du panier, calcul automatique des totaux en Dinars Tunisiens (DT), frais de livraison (gratuit dès 80 DT) et timbre fiscal. Coordonne la réservation du stock avec le Stock Service et déclenche l'envoi des alertes via le Notification Service. |
-| **Stock Service** | `3005` | **Gestion des Inventaires Répartis** : Contrôle atomique de la disponibilité, décrémentation lors de la commande pour empêcher le surbooking (overselling), et transaction de compensation (**Rollback**) en cas d'annulation. |
-| **Notification Service** | `3006` | **Alertes et Suivi Événementiel** : Notification de confirmation de commande, mises à jour des états de livraison aux clients et artisans, alertes de seuil de stock bas. |
+| **API Gateway** | `8080` | **Point d'entrée unique**. Route les requêtes, masque la topologie interne, agrège les checks de santé (`/health`), applique les CORS et gère la tolérance aux pannes. |
+| **Auth Service** | `3001` | **Gestion des Identités** : Inscription, connexion, génération des JWT, validation des privilèges RBAC (`admin`, `seller`, `customer`). |
+| **Store Service** | `3002` | **Gestion des Boutiques** : Profils des ateliers tunisiens (Nabeul, Djerba, Tunis, etc.), modération et notation. |
+| **Product Service** | `3003` | **Catalogue & Produits** : Recherche, filtres par métier d'art et catégories (Mode, Céramique, Décoration, Terroir, etc.). |
+| **Order Service** | `3004` | **Commandes Multi-Vendeurs** : Calcul des totaux en Dinars Tunisiens (DT), orchestration de la réservation avec le Stock Service et déclenchement des alertes. |
+| **Stock Service** | `3005` | **Gestion des Inventaires** : Contrôle atomique de la disponibilité, décrémentation temps-réel, et transaction de compensation (**Rollback**) si annulation. |
+| **Notification Service** | `3006` | **Système d'Alertes** : Envoi de confirmations de commande, alertes vendeur et suivi d'acheminement. |
 
 ---
 
-## 🗄️ 3. Base de Données — Supabase PostgreSQL
+## 🚀 4. Installation & Démarrage Rapide
 
-Le schéma de données complet se trouve dans [`database/schema.sql`](database/schema.sql). Il contient les **12 tables requises** :
+### Prérequis
+- **Node.js** (version 18 ou supérieure)
+- **Git**
 
-1. `users` : Comptes utilisateurs avec hash bcrypt et rôles (`customer`, `seller`, `admin`).
-2. `stores` : Ateliers et boutiques des vendeurs.
-3. `categories` : Départements de produits (Fashion, Beauty, Electronics, Home & Decoration, Accessories, Sports, Céramique, Terroir).
-4. `products` : Articles artisanaux avec prix en Dinars Tunisiens (DT).
-5. `stock` : Quantités physiques en stock et seuils d'alerte de réapprovisionnement.
-6. `carts` : Paniers persistants des utilisateurs.
-7. `cart_items` : Lignes d'articles rattachées aux paniers.
-8. `orders` : Commandes multi-vendeurs avec adresse de livraison et statut.
-9. `order_items` : Lignes détaillées des commandes groupées par atelier artisan.
-10. `notifications` : Journal des alertes et événements système.
-11. `reviews` : Avis clients et notes étoilées par produit.
-12. `wishlist` : Produits favoris sauvegardés par chaque utilisateur.
+### A. Cloner le Projet
+```bash
+git clone https://github.com/ayazouaghi370-netizen/eya.git
+cd eya
+```
 
-### Configuration Supabase :
-1. Créez un compte et un projet sur [Supabase.com](https://supabase.com).
-2. Rendez-vous dans l'onglet **SQL Editor**.
-3. Copiez le contenu du fichier [`database/schema.sql`](database/schema.sql) et cliquez sur **Run**.
-4. Récupérez vos identifiants dans **Project Settings > API** et renseignez-les dans le fichier `.env` :
-   ```env
-   SUPABASE_URL=https://votre-projet.supabase.co
-   SUPABASE_ANON_KEY=votre_cle_anon_publique
-   SUPABASE_SERVICE_ROLE_KEY=votre_cle_service_secrete
-   ```
-
-> 💡 **Mode Démo Tolérant aux Pannes** : Si Supabase n'est pas encore configuré ou en cas de coupure réseau, le backend bascule automatiquement sur la persistance JSON locale dans `database/data/`. L'application est donc **100% fonctionnelle immédiatement**.
-
----
-
-## 💻 4. Installation et Démarrage
-
-### Prérequis :
-- **Node.js** (v18 ou supérieur recommandé)
-- **npm** (inclus avec Node.js)
-- **Docker & Docker Compose** (optionnel pour le mode conteneurisé)
-
-### Étape 1 : Installation des dépendances
-```powershell
+### B. Installer les Dépendances
+```bash
+# Installation globale des dépendances pour tous les microservices et le frontend
 npm run install:all
 ```
-*(Cette commande installe les dépendances de l'API Gateway, des 6 microservices et du frontend en une seule fois).*
 
----
+### C. Lancer l'Application
 
-### Étape 2 : Lancement de l'application
+#### Option 1 : Lancement Complet (Recommandé)
+Dans un terminal, démarrez l'ensemble des microservices et la passerelle :
+```bash
+node start-all.js
+```
+Dans un deuxième terminal, lancez l'interface Frontend :
+```bash
+npm run dev:frontend
+```
 
-#### Option A — Démarrage Local Express (Recommandé pour la soutenance) :
+Accédez à :
+- **Frontend Web** : [http://localhost:5173](http://localhost:5173)
+- **API Gateway & Health Check** : [http://localhost:8080/health](http://localhost:8080/health)
 
-1. **Démarrer les 7 microservices backend en un clic :**
-   ```powershell
-   npm run dev:all
-   ```
-   *Tous les services démarrent en parallèle avec affichage de leur port respectif.*
-
-2. **Démarrer le Frontend (dans un autre terminal) :**
-   ```powershell
-   npm run dev:frontend
-   ```
-   👉 Ouvrez votre navigateur sur : **`http://localhost:5173`**
-
----
-
-#### Option B — Démarrage Conteneurisé avec Docker Compose :
-
-```powershell
+#### Option 2 : Lancement avec Docker Compose
+```bash
 docker-compose up --build
 ```
-Cette commande construit les images Docker et lance les 8 conteneurs dans le réseau virtuel `localhub-net`.
-
-Pour arrêter les conteneurs :
-```powershell
-docker-compose down
-```
 
 ---
 
-## 🔌 5. Ports et Cartographie Réseau
+## 🔑 5. Comptes de Test & Démonstration
 
-| Service / Composant | Port | URL Principale |
-| :--- | :---: | :--- |
-| **Frontend Web** | `5173` | http://localhost:5173 |
-| **API Gateway** | `8080` | http://localhost:8080 |
-| **Auth Service** | `3001` | http://localhost:3001 |
-| **Store Service** | `3002` | http://localhost:3002 |
-| **Product Service** | `3003` | http://localhost:3003 |
-| **Order Service** | `3004` | http://localhost:3004 |
-| **Stock Service** | `3005` | http://localhost:3005 |
-| **Notification Service** | `3006` | http://localhost:3006 |
+Des boutons **"1-Clic"** sont directement intégrés dans la boîte de connexion du site pour faciliter les tests :
+
+| Rôle | Email | Mot de passe | Accès & Fonctionnalités |
+| :--- | :--- | :--- | :--- |
+| 👑 **Security Admin** | `ayazouaghi370@gmail.com` | `Ayouta#` | Dashboard Admin complet (`/admin`), gestion des comptes, métriques du système. |
+| 🛡️ **Admin Standard** | `admin@localhub.tn` | `admin123` | Supervision des boutiques et statistiques. |
+| 🏪 **Artisan / Vendeur** | `fekhar@nabeul.tn` | `password123` | Dashboard Vendeur (`/seller/dashboard`), gestion des stocks et commandes. |
+| 👤 **Client Démo** | `client@tounes.tn` | `password123` | Navigation, panier multi-boutiques, suivi des commandes (`/orders`). |
 
 ---
 
-## 🧪 6. Suite de Tests Automatisés
+## 🧪 6. Tests Automatisés de Bout-en-Bout (E2E)
 
-Le projet comprend une suite complète de tests d'intégration répartie validant les flux réels :
-```powershell
+Pour valider l'intégrité de la plateforme répartie et de tous les flux inter-services :
+
+```bash
 npm run test:e2e
 ```
 
-**Résultats validés (13/13 tests réussis) :**
+**Couverture des Tests (13/13 Validés avec Succès) :**
 - [x] Santé globale et routage via l'API Gateway (`/health`)
-- [x] Inscription et connexion sécurisée par JWT et bcrypt
+- [x] Inscription et authentification sécurisée (JWT & Bcrypt)
 - [x] Récupération et filtrage des ateliers artisans
-- [x] Consultation et publication de créations dans le catalogue
-- [x] Initialisation atomique du stock par le Stock Service
-- [x] Création d'une commande multi-vendeurs
-- [x] Décrémentation du stock en temps réel
-- [x] Envoi de notification de confirmation de commande
-- [x] Annulation de commande et restauration automatique du stock (Rollback Saga)
-- [x] Persistance permanente des données
+- [x] Consultation et publication de produits dans le catalogue
+- [x] Initialisation et vérification atomique des stocks
+- [x] Validation de commande multi-vendeurs avec calcul DT
+- [x] Décrémentation automatique du stock en temps réel
+- [x] Envoi événementiel de notification de commande
+- [x] Annulation de commande avec compensation (**Rollback de Stock**)
+- [x] Persistance permanente et résilience des données
 
 ---
 
-## 🎯 7. Scénario de Démonstration pour la Soutenance (Jury)
+## 🎯 7. Scénario de Présentation pour la Soutenance (Jury)
 
-Pour présenter ce projet devant le jury académique, suivez ce déroulé pas à pas :
-
-### Étape 1 : Présentation de la Passerelle et des Microservices
-1. Ouvrez `http://localhost:8080/health` dans le navigateur.
-2. Montrez au jury que la **Passerelle API regroupe l'état de santé et la latence** de chacun des 6 microservices indépendants.
-
-### Étape 2 : Parcours Client & Expérience d'Achat
-1. Accédez à `http://localhost:5173/`.
-2. Cliquez sur **"Boutique"** ou naviguez dans les filtres par métier d'art.
-3. Cliquez sur un produit pour voir la fiche détaillée (`/product/:id`) avec sa galerie d'images, le stock disponible et les avis certifiés.
-4. Ajoutez des produits d'artisans différents (ex: poterie de Nabeul + tapis de Djerba) au panier.
-5. Ouvrez le panier : observez le **regroupement multi-vendeurs** des articles.
-6. Entrez le code promo `TOUNES15` (-15%) et passez à la caisse (`/checkout`).
-7. Choisissez **Paiement à la livraison** et confirmez la commande.
-
-### Étape 3 : Démonstration de la Communication Inter-Services
-1. Montrez dans les logs du terminal comment :
-   - `Order Service` interroge `Stock Service` pour réserver le stock.
-   - `Stock Service` décrémente la quantité physique en stock.
-   - `Order Service` notifie `Notification Service`.
-   - `Notification Service` envoie la confirmation visible dans l'onglet **Notifications**.
-
-### Étape 4 : Démonstration du Rollback / Tolérance aux Pannes
-1. Allez dans **"Mes Commandes"** (`/orders`).
-2. Annulez la commande que vous venez de passer.
-3. Montrez au jury que le `Stock Service` a **automatiquement restitué les unités en stock** (principe de compensation transactionnelle des systèmes distribués).
-
-### Étape 5 : Tableaux de Bord Seller & Admin
-1. Cliquez sur **Connexion > Accès Démo Rapide** :
-   - Sélectionnez **Artisan / Vendeur** pour inspecter le **Seller Dashboard** (`/seller/dashboard`) : gestion des créations, commandes de l'atelier, mise à jour du statut (Confirmer, Préparer, Expédier) et alertes de stock.
-   - Sélectionnez **Administrateur** pour inspecter l'**Admin Dashboard** (`/admin`) : supervision globale des utilisateurs, modération des vendeurs, chiffres d'affaires de la plateforme et monitoring des microservices.
+1. **Vérification de la Topologie Répartie** :
+   - Ouvrez [http://localhost:8080/health](http://localhost:8080/health) pour montrer au jury l'état en direct des 6 microservices indépendants interrogés par la passerelle.
+2. **Cycle d'Achat Client** :
+   - Allez sur [http://localhost:5173](http://localhost:5173).
+   - Parcourez les catégories et ajoutez des articles d'ateliers différents (ex: poterie de Nabeul + huile essentielle de Zaghouan).
+   - Validez la commande en paiement à la livraison.
+3. **Observation de la Communication Inter-Services** :
+   - Montrez dans la console le flux distribué : `Order Service` $\rightarrow$ `Stock Service` (réservation) $\rightarrow$ `Notification Service` (alerte).
+4. **Démonstration du Rollback (Pattern Saga)** :
+   - Annulez la commande dans "Mes Commandes" : montrez que le `Stock Service` réincrémente automatiquement le stock sans intervention manuelle.
+5. **Démonstration des Espaces Vendeur & Administrateur** :
+   - Connectez-vous avec le compte **Security Admin** (`ayazouaghi370@gmail.com`) pour montrer la console de modération des boutiques et des utilisateurs.
 
 ---
 
-## 🎓 8. Concepts Techniques Clés Expliqués Simplement
-
-- **Système Réparti (Distributed System)** : Au lieu d'avoir un seul gros programme monolithique, l'application est découpée en services spécialisés. Si le service de notification rencontre un problème, les clients peuvent toujours acheter et payer sans interruption.
-- **API Gateway Pattern** : La passerelle joue le rôle d'aiguilleur. Le client (frontend) n'a besoin de connaître qu'une seule adresse (`localhost:8080`), et la passerelle redirige intelligemment vers le bon service interne.
-- **Pattern Saga & Compensation** : Dans une architecture sans transaction SQL globale partagée, si une commande est annulée, le système envoie une transaction compensatoire pour réapprovisionner le stock.
-- **Sécurité RBAC (Role-Based Access Control)** : Les privilèges sont strictement vérifiés au niveau du backend grâce aux jetons JWT signés cryptographiquement. Un client ne peut pas exécuter d'actions réservées aux artisans ou à l'administrateur.
+## 📄 Licence
+Projet académique développé dans le cadre du module **Systèmes Répartis**. Tous droits réservés.
